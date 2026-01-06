@@ -16,16 +16,15 @@ class AdminController extends Controller
         return view('dashboard', compact('title', 'userCount', 'latestUsers'));
 
         //  with()
-        // return view('dashboard')
-        //       ->with('title', $title)
-        //       ->with('userCount', $userCount)
-        //       ->with('latestUsers', $latestUsers);
+        return view('dashboard')
+              ->with('title', $title)
+              ->with('userCount', $userCount)
+              ->with('latestUsers', $latestUsers);
 
-        //  Array syntax
-        // return view('dashboard', [
-        //     'title' => $title,
-        //     'userCount' => $userCount,
-        //     'latestUsers' => $latestUsers
-        // ]);
+        return view('dashboard', [
+            'title' => $title,
+            'userCount' => $userCount,
+            'latestUsers' => $latestUsers
+        ]);
     }
 }

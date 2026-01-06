@@ -31,7 +31,6 @@ class PageController extends Controller
     {
         return view('user', ['username' => $name]);
     }
-//*****************************************************************************
     public function product()
     {
         $products = [
@@ -47,7 +46,6 @@ class PageController extends Controller
             ['name' => 'Laptop', 'price' => 800],
             ['name' => 'Phone', 'price' => 500],
         ];
-        // $product = null;
         foreach ($products as $item) {
             if ($item['name'] === $name) {
                 $product = $item;
@@ -58,4 +56,3 @@ class PageController extends Controller
     }
 
 }
-//*****************************************************************************
